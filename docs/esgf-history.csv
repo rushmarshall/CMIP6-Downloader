@@ -419,3 +419,9 @@ date,node,status,response_ms
 2026-12-17,NCI (Australia),slow,8864
 2026-12-17,CEDA (UK),offline,-1
 2026-12-17,CMCC (Italy),offline,855
+2026-12-18,LLNL (USA),online,414
+2026-12-18,DKRZ (Germany),offline,-1
+2026-12-18,IPSL (France),offline,-1
+2026-12-18,NCI (Australia),online,1595
+2026-12-18,CEDA (UK),offline,-1
+2026-12-18,CMCC (Italy),offline,693
